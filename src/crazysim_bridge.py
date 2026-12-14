@@ -171,7 +171,7 @@ class CrazySimBridge:
         """
         Reads single keystrokes in raw terminal mode.
 
-        Hold a key → axis stays at ±1.  Release (no input for 80 ms) → axis
+        Hold a key: axis stays at ±1.  Release (no input for 80 ms) -> axis
         resets to 0.  Ctrl-C / ESC stop the bridge.
         """
         fd = sys.stdin.fileno()
